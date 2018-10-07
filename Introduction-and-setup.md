@@ -22,5 +22,10 @@ To finish the set up install apache2 Web Server and php:
 
 `#sudo apt-get install php7.0`
 
+Now you can download the repository to you Web Server directory:
+
+`#cd /var/www/html`
+
+`#git clone https://github.com/msancp06/WebPins.git`
 
 
