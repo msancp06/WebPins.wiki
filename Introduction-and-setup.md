@@ -16,7 +16,9 @@ But if you are working with a Linux OS without Python preintalled just run apt o
 
 `#sudo apt-get install python3`
 
-To finish the set up install php:
+To finish the set up install apache2 Web Server and php:
+
+`#sudo apt-get install apache2`
 
 `#sudo apt-get install php7.0`
 
